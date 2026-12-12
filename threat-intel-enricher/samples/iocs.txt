@@ -1,0 +1,11 @@
+# Sample indicators. Safe, well-known values used only to demonstrate the tool.
+8.8.8.8                 # Google public DNS (expected: clean)
+1.1.1.1                 # Cloudflare public DNS (expected: clean)
+45.33.32.156            # scanme.nmap.org (a host that allows test scanning)
+192.168.1.10            # private address, will be skipped
+hxxp://malware-example[.]test/payload.exe
+login-update-example[.]test
+d41d8cd98f00b204e9800998ecf8427e   # MD5 of an empty file
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855   # SHA256 of an empty file
+not-an-ioc
+8.8.8.8                 # duplicate, removed automatically
